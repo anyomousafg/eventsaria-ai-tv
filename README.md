@@ -240,4 +240,36 @@ EventsARIA AI Live TV V2 ist released (siehe [README](README.md)). Dieses Issue 
 ## Referenzen
 - Architektur: [README → Architektur](README.md)
 - Services: `backend/app/services/`
+[Roadmap] v2.1 — Multi-Channel, TikTok-Upload, GPU-Rendering
+## Ziel
+EventsARIA AI Live TV V2 ist released (siehe [README](README.md)). Dieses Issue sammelt die nächsten Meilensteine für v2.1.
+
+## Meilensteine
+
+### 1. Multi-Channel-Support
+- [ ] Mehrere TV-Sender parallel (channels-Tabelle existiert bereits)
+- [ ] Pro Kanal: eigenes Branding, eigener Sendeplan, eigener Stream-Key
+- [ ] Kanal-Umschalter im Command Center
+
+### 2. Social Multi-Platform-Upload
+- [ ] TikTok Content Posting API Integration
+- [ ] Instagram Reels Upload
+- [ ] X / LinkedIn Auto-Posting aus `services/social_publisher.py`
+
+### 3. GPU-Rendering (optional)
+- [ ] ComfyUI-Integration für KI-generierte Visuals
+- [ ] Env-Flag `GPU_RENDERING=true` in `.env.example`
+
+### 4. WordPress
+- [ ] Theme auf WordPress.org veröffentlichen
+- [ ] Gutenberg-Blocks für alle 4 Shortcodes
+
+## Akzeptanzkriterien
+- [ ] CI bleibt grün (`./scripts/healthcheck.sh`)
+- [ ] Backend-Tests erweitert
+- [ ] README + CHANGELOG aktualisiert
+
+## Referenzen
+- Architektur: [README → Architektur](README.md)
+- Services: `backend/app/services/`
 
